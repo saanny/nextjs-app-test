@@ -1,0 +1,17 @@
+export const siteConfig = {
+    name: 'BlankTemplate.com',
+    logoName: 'BlankTemplate',
+    disclosurePhone: 'xxx-xxx-xxxx',
+    adminEmail: 'test@example.com',
+    affiliateId: 'xxx',
+    version: '1.0.0',
+    storeKey: 'xxx',
+    googleAnalyticsId: '',
+    tiktokPixelId: '',
+    facebookPixelId: '',
+    fullstoryId: '',
+    gcaptchaSiteKey: 'xxx',
+    gcaptchaSecretKey: 'xxx',
+    fromEmail: 'test@example.com',
+    contactEmails: ['support@example.com'],
+};
