@@ -3,7 +3,7 @@ import ShortForm from '@/components/ShortForm';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: 'BlankTemplate.com: Personal Loans - Request Online for Any Reason',
+  title: ' Personal Loans - Request Online for Any Reason',
   description: 'BlankTemplate.com can help you find a lender that offers installment and personal loans. Request your loan online and get funded in as soon as the next business day.',
 };
 
